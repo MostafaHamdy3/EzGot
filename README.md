@@ -1,10 +1,23 @@
-# EzGot
+<p align="center">
+  <img src="docs/images/icon.png" width="120" alt="EzGot logo">
+</p>
+
+<h1 align="center">EzGot</h1>
 
 **English version:** [available at the end of this page](#english).
 
 <div dir="rtl">
 
 تطبيق أندرويد بينزّل الفيديوهات من اللينك على معرض الصور في موبايلك. بيدعم YouTube وTikTok وFacebook وInstagram وX وبوستات LinkedIn العامة.
+
+الصق اللينك، أو شاركه من أي تطبيق تاني، واختار الجودة. التحميل بيشتغل في الخلفية على موبايلك نفسه، من غير سيرفر ومن غير حساب.
+
+<p align="center">
+  <img src="docs/images/home-ar.jpg" height="380" alt="الشاشة الرئيسية والمنصات المدعومة">
+  <img src="docs/images/quality-ar.png" height="380" alt="اختيار جودة الفيديو">
+  <img src="docs/images/settings-ar.jpg" height="380" alt="الإعدادات: اللغة والثيم والتحديثات">
+  <img src="docs/images/pledge-ar.jpg" height="380" alt="شاشة التعهد قبل استخدام التطبيق">
+</p>
 
 ## التحميل
 
@@ -22,7 +35,39 @@
 1. من موبايلك، اضغط على لينك أحدث APK في الجدول اللي فوق.
 2. افتح الملف بعد ما ينزل. لو أندرويد سألك، اسمح للمتصفح بتثبيت التطبيقات.
 
-نزّل الفيديوهات بتاعتك بس، أو المحتوى اللي معاك إذن بحفظه.
+بعد كده تقدر تدوّر على أي نسخة جديدة من إعدادات التطبيق.
+
+## المميزات
+
+- **اختيار الجودة:** لحد 1080p، مع حجم الملف لو الموقع بيوضّحه.
+- **صوت بس:** لو الموقع بيوفّر الصوت لوحده، تقدر تختار من كل الجودات المتاحة.
+- **جزء من الفيديو:** حدد وقت البداية والنهاية، ونزّل الجزء ده بس.
+- **تحميل في الخلفية:** التحميلات بتنزل واحد ورا التاني، مع إشعار بالتقدم وزرار إلغاء.
+- **حفظ منظم:** الفيديوهات في ألبوم EzGot في المعرض، والصوت في مكتبة الموسيقى.
+- **سجل التحميلات:** افتح أو شارك أو امسح تحميلاتك القديمة، أو جرّب اللي فشل تاني.
+- **عربي وإنجليزي:** مع ثيم فاتح وغامق.
+- **تحديثات من جوه التطبيق:** كل نسخة بيتم التأكد من سلامتها (SHA-256) قبل التثبيت.
+
+## حدود التطبيق
+
+- مفيش 4K، ولا تحويل لـ MP3، ولا تحميل قوايم تشغيل كاملة.
+- مفيش تسجيل دخول للمواقع، فالفيديوهات الخاصة مش هتنزل.
+- المواقع بتتغير كتير. لو موقع بطّل يشتغل، حدّث yt-dlp من إعدادات التطبيق.
+- ساعات YouTube بيطلب إثبات إنك مش روبوت. التطبيق مش بيتخطى ده، فاستنى شوية وجرّب تاني.
+
+## الخصوصية
+
+مفيش إعلانات ولا تتبع ولا تحليلات. اللينكات والسجل بيفضلوا على موبايلك. التطبيق بيتصل بس بالموقع اللي بتنزّل منه، وبمصدر تحديثات yt-dlp، وبـ GitHub عشان تحديثات التطبيق.
+
+## شروط الاستخدام
+
+EzGot معمول لتحميل الحلال بس، وبيطلب منك تتعهد بكده قبل ما تبدأ. لا أجيز استخدامه في تحميل الأغاني بموسيقى، أو المسلسلات، أو الإباحية، أو أي حاجة تانية حرام.
+
+نزّل الفيديوهات بتاعتك بس، أو المحتوى اللي معاك إذن بحفظه، والتزم بشروط كل موقع. التطبيق مش بيتخطى تسجيل الدخول ولا المحتوى المدفوع ولا حماية DRM.
+
+## لقيت مشكلة؟
+
+[افتح Issue](https://github.com/MostafaHamdy3/EzGot/issues/new) واكتب إصدار التطبيق، والموقع اللي كنت بتنزّل منه، وإيه اللي حصل.
 
 </div>
 
@@ -31,6 +76,15 @@
 ## English
 
 An Android app that saves videos from a link to your phone's gallery. It supports YouTube, TikTok, Facebook, Instagram, X and public LinkedIn posts.
+
+Paste a link, or share it from another app, then pick a quality. The download runs in the background, on the phone itself: there is no server and no account.
+
+<p align="center">
+  <img src="docs/images/home-en.jpg" height="380" alt="Home screen with the supported platforms">
+  <img src="docs/images/quality-en.png" height="380" alt="Picking a video quality, light theme">
+  <img src="docs/images/settings-en.jpg" height="380" alt="Settings: language, theme and updates">
+  <img src="docs/images/pledge-en.jpg" height="380" alt="The promise screen shown before you start">
+</p>
 
 ### Download
 
@@ -48,4 +102,36 @@ You need a 64-bit (arm64) phone running Android 7.0 or later.
 1. On your phone, tap the latest APK in the table above.
 2. Open the downloaded file. If Android asks, allow your browser to install apps.
 
-Download only your own videos, or content you have permission to save.
+After that, you can check for new versions in the app's Settings.
+
+### Features
+
+- **Quality choice:** up to 1080p, with file sizes when the site reports them.
+- **Audio only:** when the site has a separate audio stream, pick from every available quality.
+- **Part of a video:** set a start and end time, and save only that part.
+- **Background downloads:** a queue that runs one download at a time, with a progress notification and a cancel button.
+- **Saved where you expect:** videos go to an EzGot gallery album, and audio to the music library.
+- **History:** open, share, retry or remove past downloads.
+- **Arabic and English:** with light and dark themes.
+- **In-app updates:** each new version is verified (SHA-256) before it is installed.
+
+### Limits
+
+- No 4K, MP3 conversion or playlists.
+- No site logins, so private videos can't be downloaded.
+- Sites change often. If one stops working, update yt-dlp from the app's Settings.
+- YouTube sometimes asks for proof that you're not a bot. The app doesn't bypass this; wait a while and try again.
+
+### Privacy
+
+EzGot has no analytics, ads or tracking. Your links and history stay on your phone. The app connects only to the site you download from, to yt-dlp's update source, and to GitHub for app updates.
+
+### Terms of use
+
+EzGot is only for downloading what is halal, and it asks you to promise that before you start. I do not permit using it to download songs with music, TV series, pornography, or anything else that is haram.
+
+Download only your own videos, or content you have permission to save, and follow each site's terms. EzGot doesn't bypass logins, paid content or DRM.
+
+### Found a problem?
+
+[Open an issue](https://github.com/MostafaHamdy3/EzGot/issues/new) with the app version, the site you were downloading from, and what happened.
