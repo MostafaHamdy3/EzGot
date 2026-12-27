@@ -13,11 +13,20 @@
 الصق اللينك، أو شاركه من أي تطبيق تاني، واختار الجودة. التحميل بيشتغل في الخلفية على موبايلك نفسه، من غير سيرفر ومن غير حساب.
 
 <p align="center" dir="rtl">
+  <img src="docs/images/pledge-ar.jpg" height="380" alt="شاشة التعهد قبل استخدام التطبيق">
   <img src="docs/images/home-ar.jpg" height="380" alt="الشاشة الرئيسية والمنصات المدعومة">
   <img src="docs/images/quality-ar.png" height="380" alt="اختيار جودة الفيديو">
   <img src="docs/images/settings-ar.jpg" height="380" alt="الإعدادات: اللغة والثيم والتحديثات">
-  <img src="docs/images/pledge-ar.jpg" height="380" alt="شاشة التعهد قبل استخدام التطبيق">
 </p>
+
+## التثبيت
+
+محتاج موبايل arm64 (64 بت) بأندرويد 7.0 أو أحدث.
+
+1. من موبايلك، اضغط على لينك أحدث APK في الجدول اللي تحت.
+2. افتح الملف بعد ما ينزل. لو أندرويد سألك، اسمح للمتصفح بتثبيت التطبيقات.
+
+بعد كده تقدر تدوّر على أي نسخة جديدة من إعدادات التطبيق.
 
 ## التحميل
 
@@ -27,15 +36,6 @@
 | 1.0.0 | 23 ديسمبر 2026 | 29.1 MB | أول إصدار | [ezgot-1.0.0.apk](https://github.com/MostafaHamdy3/EzGot/releases/download/v1.0.0/ezgot-1.0.0.apk) |
 
 تفاصيل كل إصدار في [صفحة الإصدارات](https://github.com/MostafaHamdy3/EzGot/releases).
-
-## التثبيت
-
-محتاج موبايل arm64 (64 بت) بأندرويد 7.0 أو أحدث.
-
-1. من موبايلك، اضغط على لينك أحدث APK في الجدول اللي فوق.
-2. افتح الملف بعد ما ينزل. لو أندرويد سألك، اسمح للمتصفح بتثبيت التطبيقات.
-
-بعد كده تقدر تدوّر على أي نسخة جديدة من إعدادات التطبيق.
 
 ## المميزات
 
@@ -63,7 +63,7 @@
 
 تطبيق EzGot معمول لتحميل الحلال بس، وبيطلب منك تتعهد بكده قبل ما تبدأ. لا أجيز استخدامه في تحميل الأغاني بموسيقى، أو المسلسلات، أو الإباحية، أو أي حاجة تانية حرام.
 
-نزّل الفيديوهات بتاعتك بس، أو المحتوى اللي معاك إذن بحفظه، والتزم بشروط كل موقع. التطبيق مش بيتخطى تسجيل الدخول ولا المحتوى المدفوع ولا حماية DRM.
+نزّل الفيديوهات الحلال فقط. التطبيق مش بيتخطى تسجيل الدخول ولا المحتوى المدفوع ولا حماية DRM.
 
 ## لقيت مشكلة؟
 
@@ -80,11 +80,20 @@ An Android app that saves videos from a link to your phone's gallery. It support
 Paste a link, or share it from another app, then pick a quality. The download runs in the background, on the phone itself: there is no server and no account.
 
 <p align="center">
+  <img src="docs/images/pledge-en.jpg" height="380" alt="The promise screen shown before you start">
   <img src="docs/images/home-en.jpg" height="380" alt="Home screen with the supported platforms">
   <img src="docs/images/quality-en.png" height="380" alt="Picking a video quality, light theme">
   <img src="docs/images/settings-en.jpg" height="380" alt="Settings: language, theme and updates">
-  <img src="docs/images/pledge-en.jpg" height="380" alt="The promise screen shown before you start">
 </p>
+
+### Install
+
+You need a 64-bit (arm64) phone running Android 7.0 or later.
+
+1. On your phone, tap the latest APK in the table below.
+2. Open the downloaded file. If Android asks, allow your browser to install apps.
+
+After that, you can check for new versions in the app's Settings.
 
 ### Download
 
@@ -94,15 +103,6 @@ Paste a link, or share it from another app, then pick a quality. The download ru
 | 1.0.0 | Dec 23, 2026 | 29.1 MB | First release | [ezgot-1.0.0.apk](https://github.com/MostafaHamdy3/EzGot/releases/download/v1.0.0/ezgot-1.0.0.apk) |
 
 See [all releases](https://github.com/MostafaHamdy3/EzGot/releases) for full release notes.
-
-### Install
-
-You need a 64-bit (arm64) phone running Android 7.0 or later.
-
-1. On your phone, tap the latest APK in the table above.
-2. Open the downloaded file. If Android asks, allow your browser to install apps.
-
-After that, you can check for new versions in the app's Settings.
 
 ### Features
 
@@ -130,7 +130,7 @@ EzGot has no analytics, ads or tracking. Your links and history stay on your pho
 
 EzGot is only for downloading what is halal, and it asks you to promise that before you start. I do not permit using it to download songs with music, TV series, pornography, or anything else that is haram.
 
-Download only your own videos, or content you have permission to save, and follow each site's terms. EzGot doesn't bypass logins, paid content or DRM.
+Download only halal videos. EzGot doesn't bypass logins, paid content or DRM.
 
 ### Found a problem?
 
