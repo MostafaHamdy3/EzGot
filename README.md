@@ -13,10 +13,11 @@
 الصق اللينك، أو شاركه من أي تطبيق تاني، واختار الجودة. التحميل بيشتغل في الخلفية على موبايلك نفسه، من غير سيرفر ومن غير حساب.
 
 <p align="center" dir="rtl">
-  <img src="docs/images/pledge-ar.jpg" height="380" alt="شاشة التعهد قبل استخدام التطبيق">
-  <img src="docs/images/home-ar.jpg" height="380" alt="الشاشة الرئيسية والمنصات المدعومة">
-  <img src="docs/images/quality-ar.png" height="380" alt="اختيار جودة الفيديو">
-  <img src="docs/images/settings-ar.jpg" height="380" alt="الإعدادات: اللغة والثيم والتحديثات">
+  <img src="docs/images/pledge-ar.jpg" height="330" alt="شاشة التعهد قبل استخدام التطبيق">
+  <img src="docs/images/home-ar.jpg" height="330" alt="الشاشة الرئيسية والمنصات المدعومة">
+  <img src="docs/images/quality-ar.png" height="330" alt="اختيار جودة الفيديو">
+  <img src="docs/images/history-ar.png" height="330" alt="سجل التحميلات">
+  <img src="docs/images/settings-ar.jpg" height="330" alt="الإعدادات: اللغة والثيم والتحديثات">
 </p>
 
 ## التثبيت
