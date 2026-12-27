@@ -12,13 +12,17 @@
 
 الصق اللينك، أو شاركه من أي تطبيق تاني، واختار الجودة. التحميل بيشتغل في الخلفية على موبايلك نفسه، من غير سيرفر ومن غير حساب.
 
-<p align="center" dir="rtl">
-  <img src="docs/images/pledge-ar.jpg" height="330" alt="شاشة التعهد قبل استخدام التطبيق">
-  <img src="docs/images/home-ar.jpg" height="330" alt="الشاشة الرئيسية والمنصات المدعومة">
-  <img src="docs/images/quality-ar.png" height="330" alt="اختيار جودة الفيديو">
-  <img src="docs/images/history-ar.png" height="330" alt="سجل التحميلات">
-  <img src="docs/images/settings-ar.jpg" height="330" alt="الإعدادات: اللغة والثيم والتحديثات">
-</p>
+## صور التطبيق
+
+| التعهد قبل الاستخدام | الصق اللينك | اختار الجودة |
+| :---: | :---: | :---: |
+| <img src="docs/images/pledge-ar.jpg" height="460" alt="شاشة التعهد قبل استخدام التطبيق"> | <img src="docs/images/home-ar.jpg" height="460" alt="الشاشة الرئيسية والمنصات المدعومة"> | <img src="docs/images/quality-ar.png" height="460" alt="اختيار جودة الفيديو"> |
+
+<br>
+
+| سجل التحميلات | الإعدادات والتحديثات |
+| :---: | :---: |
+| <img src="docs/images/history-ar.png" height="460" alt="سجل التحميلات"> | <img src="docs/images/settings-ar.jpg" height="460" alt="الإعدادات: اللغة والثيم والتحديثات"> |
 
 ## التثبيت
 
@@ -80,12 +84,11 @@ An Android app that saves videos from a link to your phone's gallery. It support
 
 Paste a link, or share it from another app, then pick a quality. The download runs in the background, on the phone itself: there is no server and no account.
 
-<p align="center">
-  <img src="docs/images/pledge-en.jpg" height="380" alt="The promise screen shown before you start">
-  <img src="docs/images/home-en.jpg" height="380" alt="Home screen with the supported platforms">
-  <img src="docs/images/quality-en.png" height="380" alt="Picking a video quality, light theme">
-  <img src="docs/images/settings-en.jpg" height="380" alt="Settings: language, theme and updates">
-</p>
+### Screenshots
+
+| Promise before you start | Paste a link | Pick a quality | Settings |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/images/pledge-en.jpg" height="380" alt="The promise screen shown before you start"> | <img src="docs/images/home-en.jpg" height="380" alt="Home screen with the supported platforms"> | <img src="docs/images/quality-en.png" height="380" alt="Picking a video quality, light theme"> | <img src="docs/images/settings-en.jpg" height="380" alt="Settings: language, theme and updates"> |
 
 ### Install
 
