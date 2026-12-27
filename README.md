@@ -45,7 +45,7 @@
 ## المميزات
 
 - **اختيار الجودة:** لحد 1080p، مع حجم الملف لو الموقع بيوضّحه.
-- **صوت بس:** لو الموقع بيوفّر الصوت لوحده، تقدر تختار من كل الجودات المتاحة.
+- **صوت بس:** لو الموقع بيوفّر الصوت لوحده، تقدر تختار من كل الجودات المتاحة. الملف بينزل غالبًا بصيغة M4A، من غير تحويل لـ MP3.
 - **جزء من الفيديو:** حدد وقت البداية والنهاية، ونزّل الجزء ده بس.
 - **تحميل في الخلفية:** التحميلات بتنزل واحد ورا التاني، مع إشعار بالتقدم وزرار إلغاء.
 - **حفظ منظم:** الفيديوهات في ألبوم EzGot في المعرض، والصوت في مكتبة الموسيقى.
@@ -55,7 +55,8 @@
 
 ## حدود التطبيق
 
-- مفيش 4K، ولا تحويل لـ MP3، ولا تحميل قوايم تشغيل كاملة.
+- مفيش 4K.
+- مفيش تحميل قوايم تشغيل كاملة حاليًا.
 - مفيش تسجيل دخول للمواقع، فالفيديوهات الخاصة مش هتنزل.
 - المواقع بتتغير كتير. لو موقع بطّل يشتغل، حدّث yt-dlp من إعدادات التطبيق.
 - ساعات YouTube بيطلب إثبات إنك مش روبوت. التطبيق مش بيتخطى ده، فاستنى شوية وجرّب تاني.
@@ -111,7 +112,7 @@ See [all releases](https://github.com/MostafaHamdy3/EzGot/releases) for full rel
 ### Features
 
 - **Quality choice:** up to 1080p, with file sizes when the site reports them.
-- **Audio only:** when the site has a separate audio stream, pick from every available quality.
+- **Audio only:** when the site has a separate audio stream, pick from every available quality. The file is usually M4A, with no conversion to MP3.
 - **Part of a video:** set a start and end time, and save only that part.
 - **Background downloads:** a queue that runs one download at a time, with a progress notification and a cancel button.
 - **Saved where you expect:** videos go to an EzGot gallery album, and audio to the music library.
@@ -121,7 +122,8 @@ See [all releases](https://github.com/MostafaHamdy3/EzGot/releases) for full rel
 
 ### Limits
 
-- No 4K, MP3 conversion or playlists.
+- No 4K.
+- No full playlist downloads for now.
 - No site logins, so private videos can't be downloaded.
 - Sites change often. If one stops working, update yt-dlp from the app's Settings.
 - YouTube sometimes asks for proof that you're not a bot. The app doesn't bypass this; wait a while and try again.
