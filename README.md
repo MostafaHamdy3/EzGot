@@ -68,7 +68,7 @@
 
 تطبيق EzGot معمول لتحميل الحلال بس، وبيطلب منك تتعهد بكده قبل ما تبدأ. لا أجيز استخدامه في تحميل الأغاني بموسيقى، أو المسلسلات، أو الإباحية، أو أي حاجة تانية حرام.
 
-نزّل الفيديوهات الحلال فقط. التطبيق مش بيتخطى تسجيل الدخول ولا المحتوى المدفوع ولا حماية DRM.
+نزّل الفيديوهات الحلال فقط.
 
 ## لقيت مشكلة؟
 
@@ -134,7 +134,7 @@ EzGot has no analytics, ads or tracking. Your links and history stay on your pho
 
 EzGot is only for downloading what is halal, and it asks you to promise that before you start. I do not permit using it to download songs with music, TV series, pornography, or anything else that is haram.
 
-Download only halal videos. EzGot doesn't bypass logins, paid content or DRM.
+Download only halal videos.
 
 ### Found a problem?
 
