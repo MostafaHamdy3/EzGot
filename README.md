@@ -37,7 +37,8 @@
 
 | الإصدار | التاريخ | الحجم | الجديد | التحميل |
 | --- | --- | --- | --- | --- |
-| **1.0.1** (الأحدث) | 26 ديسمبر 2026 | 29.1 MB | تنزيل جزء من الفيديو بس، دعم بوستات LinkedIn العامة، الاختيار من كل جودات الصوت المتاحة | [ezgot-1.0.1.apk](https://github.com/MostafaHamdy3/EzGot/releases/download/v1.0.1/ezgot-1.0.1.apk) |
+| **1.0.2** (الأحدث) | 1 يناير 2027 | 29.2 MB | تحميل قوايم تشغيل YouTube لحد 50 فيديو مرة واحدة، تجهيز أسرع لفيديوهات YouTube، استكمال التحميل تلقائيًا لما النت يرجع | [ezgot-1.0.2.apk](https://github.com/MostafaHamdy3/EzGot/releases/download/v1.0.2/ezgot-1.0.2.apk) |
+| 1.0.1 | 26 ديسمبر 2026 | 29.1 MB | تنزيل جزء من الفيديو بس، دعم بوستات LinkedIn العامة، الاختيار من كل جودات الصوت المتاحة | [ezgot-1.0.1.apk](https://github.com/MostafaHamdy3/EzGot/releases/download/v1.0.1/ezgot-1.0.1.apk) |
 | 1.0.0 | 23 ديسمبر 2026 | 29.1 MB | أول إصدار | [ezgot-1.0.0.apk](https://github.com/MostafaHamdy3/EzGot/releases/download/v1.0.0/ezgot-1.0.0.apk) |
 
 تفاصيل كل إصدار في [صفحة الإصدارات](https://github.com/MostafaHamdy3/EzGot/releases).
@@ -47,7 +48,9 @@
 - **اختيار الجودة:** لحد 1080p، مع حجم الملف لو الموقع بيوضّحه.
 - **صوت بس:** لو الموقع بيوفّر الصوت لوحده، تقدر تختار من كل الجودات المتاحة. الملف بينزل غالبًا بصيغة M4A، من غير تحويل لـ MP3.
 - **جزء من الفيديو:** حدد وقت البداية والنهاية، ونزّل الجزء ده بس.
+- **قوايم التشغيل:** نزّل قايمة تشغيل من YouTube، لحد 50 فيديو مرة واحدة.
 - **تحميل في الخلفية:** التحميلات بتنزل واحد ورا التاني، مع إشعار بالتقدم وزرار إلغاء.
+- **استكمال تلقائي:** لو النت قطع، التحميل بيكمل لوحده لما يرجع.
 - **حفظ منظم:** الفيديوهات في ألبوم EzGot في المعرض، والصوت في مكتبة الموسيقى.
 - **سجل التحميلات:** افتح أو شارك أو امسح تحميلاتك القديمة، أو جرّب اللي فشل تاني.
 - **عربي وإنجليزي:** مع ثيم فاتح وغامق.
@@ -56,7 +59,7 @@
 ## حدود التطبيق
 
 - مفيش 4K.
-- مفيش تحميل قوايم تشغيل كاملة حاليًا.
+- قوايم التشغيل من YouTube بس، ولحد 50 فيديو في المرة.
 - مفيش تسجيل دخول للمواقع، فالفيديوهات الخاصة مش هتنزل.
 - المواقع بتتغير كتير. لو موقع بطّل يشتغل، حدّث yt-dlp من إعدادات التطبيق.
 - ساعات YouTube بيطلب إثبات إنك مش روبوت. التطبيق مش بيتخطى ده، فاستنى شوية وجرّب تاني.
@@ -104,7 +107,8 @@ After that, you can check for new versions in the app's Settings.
 
 | Version | Released | Size | What's new | Download |
 | --- | --- | --- | --- | --- |
-| **1.0.1** (latest) | Dec 26, 2026 | 29.1 MB | Save only part of a video, public LinkedIn posts, choice of all available audio qualities | [ezgot-1.0.1.apk](https://github.com/MostafaHamdy3/EzGot/releases/download/v1.0.1/ezgot-1.0.1.apk) |
+| **1.0.2** (latest) | Jan 1, 2027 | 29.2 MB | YouTube playlists of up to 50 videos at once, YouTube videos get ready faster, downloads resume on their own when the connection returns | [ezgot-1.0.2.apk](https://github.com/MostafaHamdy3/EzGot/releases/download/v1.0.2/ezgot-1.0.2.apk) |
+| 1.0.1 | Dec 26, 2026 | 29.1 MB | Save only part of a video, public LinkedIn posts, choice of all available audio qualities | [ezgot-1.0.1.apk](https://github.com/MostafaHamdy3/EzGot/releases/download/v1.0.1/ezgot-1.0.1.apk) |
 | 1.0.0 | Dec 23, 2026 | 29.1 MB | First release | [ezgot-1.0.0.apk](https://github.com/MostafaHamdy3/EzGot/releases/download/v1.0.0/ezgot-1.0.0.apk) |
 
 See [all releases](https://github.com/MostafaHamdy3/EzGot/releases) for full release notes.
@@ -114,7 +118,9 @@ See [all releases](https://github.com/MostafaHamdy3/EzGot/releases) for full rel
 - **Quality choice:** up to 1080p, with file sizes when the site reports them.
 - **Audio only:** when the site has a separate audio stream, pick from every available quality. The file is usually M4A, with no conversion to MP3.
 - **Part of a video:** set a start and end time, and save only that part.
+- **Playlists:** download a YouTube playlist, up to 50 videos at once.
 - **Background downloads:** a queue that runs one download at a time, with a progress notification and a cancel button.
+- **Automatic resume:** if the connection drops, the download continues on its own when it returns.
 - **Saved where you expect:** videos go to an EzGot gallery album, and audio to the music library.
 - **History:** open, share, retry or remove past downloads.
 - **Arabic and English:** with light and dark themes.
@@ -123,7 +129,7 @@ See [all releases](https://github.com/MostafaHamdy3/EzGot/releases) for full rel
 ### Limits
 
 - No 4K.
-- No full playlist downloads for now.
+- Playlists work for YouTube only, up to 50 videos at a time.
 - No site logins, so private videos can't be downloaded.
 - Sites change often. If one stops working, update yt-dlp from the app's Settings.
 - YouTube sometimes asks for proof that you're not a bot. The app doesn't bypass this; wait a while and try again.
